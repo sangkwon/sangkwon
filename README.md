@@ -1,4 +1,4 @@
-# 김상권 · Sangkwon, Kim
+# 김상권 · Kim,Sangkwon
 
 개발자 · 개발 매니저 · 대한민국 서울
 
